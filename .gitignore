@@ -1,0 +1,14 @@
+# Java
+/target/
+/*.iml
+*.class
+
+# Node / Web
+/node_modules/
+/public/js/*.map
+
+# OS files
+.DS_Store
+
+# IDE files
+.idea/

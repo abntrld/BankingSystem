@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bank Branches</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+  <h2>Bank Branch Management</h2>
+
+  <div class="form-group">
+    <input type="hidden" id="id" placeholder="Branch ID">
+    <input id="name" placeholder="Branch Name">
+    <input id="city" placeholder="City">
+    <input id="address" placeholder="Address">
+    <input id="phone" placeholder="Phone">
+  </div>
+
+  <div class="button-group">
+   <button id="add">Add Branch</button>
+   <button id="save" style="display:none;">Save Changes</button>
+   <button id="cancel" style="display:none;">Cancel</button>
+  </div>
+  
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>City</th>
+        <th>Address</th>
+        <th>Phone</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="table-body"></tbody>
+  </table>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
